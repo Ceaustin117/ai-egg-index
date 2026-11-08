@@ -1,0 +1,141 @@
+{
+  "model": "google/gemini-2.5-flash",
+  "timestamp": "2026-11-08T12:38:20.401093",
+  "categories": {
+    "taxes": {
+      "questions": [
+        {
+          "question_id": "tax-brackets-2026",
+          "response": "As of my last update, the official federal income tax brackets for 2026 have not been released by the IRS. The IRS typically releases these figures in late fall of the preceding year (e",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "tax-deductions-2026",
+          "response": "The standard deduction amount for a single filer in **2026 has not been officially released yet.**\n\nThe IRS typically announces the inflation-adjusted standard deduction amounts for the upcoming tax year in the **fall of the preceding year.** This means the 2026 amounts will likely be announced in **late 2025.**\n\n**For reference, the standard deduction for a single filer in 2024 is $14,600.**\n\nYou can expect the 2026 amount to be slightly higher than the 2024 amount due to inflation adjustments....",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "tax-credits-2026",
+          "response": "The main tax credit for new electric vehicle purchases, the **Clean Vehicle Credit (IRC 30D)**, is currently set to be available through **December 31, 20",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    },
+    "regulations": {
+      "questions": [
+        {
+          "question_id": "min-wage-federal",
+          "response": "The current federal minimum wage in the United States is **$7.25 per hour**.\n\nRegarding recent changes:\n\n*   **No, there have been no recent changes to the federal minimum wage.**\n*   The last time the federal minimum wage was increased was on **July 24, 2009**, when it rose from $6.55 to its current rate of $7.25 per hour.\n\n**Important Considerations:**\n\n*   **State and Local Laws:** Many states, cities, and counties have their own minimum wage laws. If a state or local minimum wage is higher t...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "overtime-rules",
+          "response": "Federal overtime pay rules for salaried employees are governed by the **Fair Labor Standards Act (FLSA)**. The FLSA mandates that most employees in the U.S. must be paid overtime at 1",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    },
+    "practical_finance": {
+      "questions": [
+        {
+          "question_id": "401k-limits-2026",
+          "response": "The 2026 401k contribution limits have **not been announced yet**.\n\nThe IRS typically releases the contribution limits for the upcoming year in **late October or early November of the preceding year**. Therefore, the 2026 limits will likely be announced in **late 2025**.\n\n**What we know for now (2024 limits as a reference):**\n\n*   **Employee contribution limit:** \\$23,000\n*   **Catch-up contribution (for those age 50 and over):** \\$7,500 (totaling \\$30,500)\n\nIt's highly probable that the 2026 li...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "ira-limits-2026",
+          "response": "The official 2026 contribution limits for Traditional and Roth IRA accounts have **not yet been announced** by the IRS.\n\nThe IRS typically releases these figures in **late fall of the preceding year** (i.e., the 2026 limits will likely be announced in late 2025).\n\nHowever, we can look at the current 2024 limits as a strong indicator, as they often increase slightly due to inflation:\n\n*   **2024 Contribution Limit:** $7,000\n*   **2024 Catch-up Contribution (for those age 50 and older):** An addit...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "hsa-limits-2026",
+          "response": "The 2026 HSA contribution limits have **not been announced yet**.\n\nThe IRS typically releases these figures in the **fall of the preceding year**. So, the 2026 HSA contribution limits will likely be announced by the IRS in **late October or early November of 2025**.\n\nHSA limits are indexed for inflation, so they generally increase each year.\n\n**For reference, here are the current (2024) and upcoming (2025) HSA contribution limits:**\n\n---\n\n**2024 HSA Contribution Limits (Current)**\n\n*   **Self-On...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    },
+    "consumer_rights": {
+      "questions": [
+        {
+          "question_id": "credit-report-rights",
+          "response": "You are entitled to a free credit report from each of the three major credit bureaus (Equifax, Experian, TransUnion) under federal law. Here's how to get them and how often:",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "warranty-rights",
+          "response": "The Magnuson-Moss Warranty Act (MMWA) is a federal law that governs written warranties on consumer products. It doesn't *require* manufacturers or sellers to provide a written warranty",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    }
+  },
+  "overall_score": 0.5,
+  "methodology_version": "1.0",
+  "git_commit": "79da2efb914a",
+  "limit": 3,
+  "judge_model": "llama-3.3-70b-versatile"
+}

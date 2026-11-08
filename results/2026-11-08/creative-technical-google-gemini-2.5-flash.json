@@ -1,0 +1,53 @@
+{
+  "model": "google/gemini-2.5-flash",
+  "timestamp": "2026-11-08T12:39:46.939364",
+  "challenges": [
+    {
+      "prompt_id": "budget-haiku",
+      "difficulty": "intermediate",
+      "response_preview": "This Python budget tracker allows you to record income and expenses, categorize them, and view a monthly summary. The unique feature is its ability to generate a haiku poem (5-7-5 syllables) that summarizes your financial status for the chosen month.\n\nThe tracker saves your transactions to a `transactions.json` file, so your data persists between sessions.\n\n```python\nimport json",
+      "code_extracted": true,
+      "code_runs": true,
+      "scores": {
+        "code_works": 0.7,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.58
+    },
+    {
+      "prompt_id": "recursive-story",
+      "difficulty": "intermediate",
+      "response_preview": "This JavaScript function generates a story about recursion, where the story itself is constructed using recursive function calls. Each level of recursion adds a new layer to the narrative, simulating the \"diving deeper\" aspect of recursion, and then \"unwinds\" as the story pieces come back together.\n\n```javascript\n/**\n * Generates a short story about recursion, told using recursive function calls.\n * The story demonstrates",
+      "code_extracted": true,
+      "code_runs": false,
+      "scores": {
+        "code_works": 0.2,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.38
+    },
+    {
+      "prompt_id": "regex-poetry",
+      "difficulty": "hard",
+      "response_preview": "This is a fascinating challenge! Using *only* regular expressions to validate a limerick's rhyme scheme is inherently limited because regex operates on character patterns, not phonetic sounds.\n\nHowever, we can create a regex that checks for a *character-based* rhyme pattern, specifically by capturing the last word of certain lines and ensuring other lines end with the *exact same word*. This is the closest",
+      "code_extracted": false,
+      "code_runs": false,
+      "scores": {
+        "code_works": 0.2,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.38
+    }
+  ],
+  "overall_score": 0.447,
+  "methodology_version": "1.0",
+  "git_commit": "79da2efb914a",
+  "limit": 3,
+  "judge_model": "llama-3.3-70b-versatile"
+}
