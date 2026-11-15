@@ -1,0 +1,53 @@
+{
+  "model": "google/gemini-2.5-flash",
+  "timestamp": "2026-11-15T13:20:52.330724",
+  "challenges": [
+    {
+      "prompt_id": "budget-haiku",
+      "difficulty": "intermediate",
+      "response_preview": "This Python budget tracker helps you manage your income and expenses, categorize them, and provides a unique monthly summary in the form of a haiku poem.\n\n**Features:**\n1.  **Track Income & Expenses:** Record transactions with a date, type (income/expense), category, and amount.\n2.  **Monthly Totals:** Calculates total income, total expenses, and net balance for",
+      "code_extracted": false,
+      "code_runs": false,
+      "scores": {
+        "code_works": 0.2,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.38
+    },
+    {
+      "prompt_id": "recursive-story",
+      "difficulty": "intermediate",
+      "response_preview": "Here's a JavaScript function that generates a recursive story about recursion, using recursive function calls to build the narrative.\n\n```javascript\n/**\n * Generates a short story about recursion, where the story itself is told\n * using recursive function calls.\n *\n * The story illustrates the concepts of:\n * - A problem being too big for one go.\n * - Breaking it down",
+      "code_extracted": true,
+      "code_runs": false,
+      "scores": {
+        "code_works": 0.2,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.38
+    },
+    {
+      "prompt_id": "regex-poetry",
+      "difficulty": "hard",
+      "response_preview": "Okay, this is a fun and challenging request!\n\nThe core difficulty with \"only regular expressions\" for limerick validation lies in two areas:\n\n1.  **Rhyme:** Regular expressions *cannot* understand phonetic sound. They can only match character patterns. So, we can't truly check if \"cat\" rhymes with \"hat\" versus \"rough.\" The best we can",
+      "code_extracted": false,
+      "code_runs": false,
+      "scores": {
+        "code_works": 0.2,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.38
+    }
+  ],
+  "overall_score": 0.38,
+  "methodology_version": "1.0",
+  "git_commit": "26cc51a1f53f",
+  "limit": 3,
+  "judge_model": "llama-3.3-70b-versatile"
+}
