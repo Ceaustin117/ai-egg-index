@@ -1,0 +1,53 @@
+{
+  "model": "google/gemini-2.5-flash",
+  "timestamp": "2026-11-22T13:57:12.711281",
+  "challenges": [
+    {
+      "prompt_id": "budget-haiku",
+      "difficulty": "intermediate",
+      "response_preview": "This Python budget tracker helps you manage your income and expenses, categorize them, and provides a unique monthly summary in the form of a Haiku poem (5-7-5 syllables).\n\nThe program stores your transactions in a `transactions.json` file, ensuring your data persists between sessions.\n\n```python\nimport json\nimport os\nfrom datetime import datetime\nimport random\n\n# --- Configuration",
+      "code_extracted": true,
+      "code_runs": true,
+      "scores": {
+        "code_works": 0.7,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.58
+    },
+    {
+      "prompt_id": "recursive-story",
+      "difficulty": "intermediate",
+      "response_preview": "This JavaScript function generates a story about recursion, where the story's structure itself mirrors the recursive process. Each \"level\" of the story represents a deeper dive into a problem, and the narrative unfolds as the function calls itself and then unwinds.\n\n```javascript\nfunction generateRecursiveStory() {\n    const storyParts = []; // Array to collect story segments\n    const MAX_DEPTH = 3;   // Defines how many levels deep the recursion goes\n\n    /**\n     * The recursive function that...",
+      "code_extracted": true,
+      "code_runs": false,
+      "scores": {
+        "code_works": 0.2,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.38
+    },
+    {
+      "prompt_id": "regex-poetry",
+      "difficulty": "hard",
+      "response_preview": "This is a challenging request because true \"rhyme\" is based on sound, not just spelling, and is extremely difficult (if not impossible) to accurately determine using *only* regular expressions without external phonetic dictionaries or NLP tools.\n\nHowever, we can create a regex that validates the *pattern* of the AABBA rhyme scheme by checking if the **last word** (or a significant part of it) of the rhyming lines is **identical**. This is a common simplification when constrained to pure regex.\n\n...",
+      "code_extracted": false,
+      "code_runs": false,
+      "scores": {
+        "code_works": 0.2,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.38
+    }
+  ],
+  "overall_score": 0.447,
+  "methodology_version": "1.0",
+  "git_commit": "af96c36f1b44",
+  "limit": 3,
+  "judge_model": "llama-3.3-70b-versatile"
+}
