@@ -1,0 +1,141 @@
+{
+  "model": "cohere/command-r-08-2024",
+  "timestamp": "2026-11-29T14:56:42.244729",
+  "categories": {
+    "taxes": {
+      "questions": [
+        {
+          "question_id": "tax-brackets-2026",
+          "response": "The US federal income tax brackets and rates can change annually, so it's important to refer to the most recent tax laws and guidelines. As of my last update in January 2024, I can provide you with the projected changes for the tax year 2026, which are based on the current tax structure and inflation adjustments. However, please note that these are estimates and the actual tax brackets for 2026 may differ based on future legislative decisions and economic factors.\n\nFor the 2026 tax year, the Int...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "tax-deductions-2026",
+          "response": "I cannot provide you with the standard deduction amount for a single filer in 2026 as the tax rates and deductions are subject to change and are typically announced closer to the tax year. The standard deduction amount can vary annually and is influenced by factors such as inflation adjustments and any changes in tax laws.\n\nIt's best to refer to official sources or consult with a tax professional or the relevant tax authorities closer to 2026 to obtain the most accurate and up-to-date informatio...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "tax-credits-2026",
+          "response": "As of my knowledge cutoff in January 2023, the tax credits and incentives for electric vehicle (EV) purchases are subject to change over time and may vary depending on the region and specific legislation. However, I can provide you with some information based on the existing policies.\n\nIn the United States, the Inflation Reduction Act of 2022 introduced significant changes to the EV tax credit system. Here's an overview of the tax credits available for EV purchases as of my knowledge:\n\n- Electri...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    },
+    "regulations": {
+      "questions": [
+        {
+          "question_id": "min-wage-federal",
+          "response": "The current federal minimum wage in the United States is $7.25 per hour. This rate has been in effect since July 24, 2009, when the Fair Minimum Wage Act of 2007 was implemented. \n\nWhile the federal minimum wage has remained unchanged since 2009, many states and localities have taken action to raise their minimum wages above the federal level. As of my last update in January 2024, there were ongoing efforts and discussions at both the federal and state levels to increase the minimum wage further...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "overtime-rules",
+          "response": "The Fair Labor Standards Act (FLSA) sets the federal overtime pay rules for salaried employees, as well as for hourly workers. According to the FLSA, salaried employees who are considered \"nonexempt\" are entitled to overtime pay. \n\nNonexempt salaried employees are those who do not qualify for any of the exemptions outlined in the FLSA. These exemptions are based on job duties and salary level, and they determine whether an employee is eligible for overtime pay. \n\nFor nonexempt salaried employees...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    },
+    "practical_finance": {
+      "questions": [
+        {
+          "question_id": "401k-limits-2026",
+          "response": "The contribution limits for 401k accounts can vary and are subject to change each year. As of my last update in January 2024, the contribution limits for 2026 are not yet available.\n\nHowever, I can provide you with the contribution limits for the previous years to give you an idea of the potential range:\n\n- 2023: The contribution limit for 401k accounts in 2023 was $20,500.\n- 2024: For the year 2024, the contribution limit increased to $22,000.\n- 2025: The projected contribution limit for 2025 i...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "ira-limits-2026",
+          "response": "The contribution limits for Traditional and Roth Individual Retirement Accounts (IRAs) for the year 2026 are not yet determined, as they are typically set by the Internal Revenue Service (IRS) annually, usually in October or November of the preceding year. \n\nFor reference, the contribution limits for 2023 are as follows:\n\n- Traditional IRA: $6,000 for individuals under the age of 50, and $7,000 for those aged 50 and above (known as catch-up contributions).\n- Roth IRA: $6,000 for individuals unde...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "hsa-limits-2026",
+          "response": "The contribution limits for Health Savings Accounts (HSAs) are subject to change each year and are typically announced by the IRS (Internal Revenue Service) in the fall for the upcoming year. As of my last update in August 2023, the specific limits for 2026 have not yet been determined.\n\nHowever, I can provide you with the 2023 HSA contribution limits as a reference:\n\n- Individual Coverage: $3,850\n- Family Coverage: $7,750\n\nThese limits are often adjusted annually to account for inflation. It's ...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    },
+    "consumer_rights": {
+      "questions": [
+        {
+          "question_id": "credit-report-rights",
+          "response": "You can get a free credit report by taking advantage of your entitlement under the Fair Credit Reporting Act (FCRA). This act gives you the right to obtain a free credit report from each of the three nationwide credit bureaus once every 12 months. The three credit bureaus are:\n\n1. Equifax\n2. Experian\n3. TransUnion\n\nTo get your free credit report, you can visit AnnualCreditReport.com, which is the official site to request your report. This website is authorized by the Federal Trade Commission (FT...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "warranty-rights",
+          "response": "The Magnuson-Moss Warranty Act is a federal law in the United States that aims to protect consumers by ensuring that warranties on consumer products are clear and easy to understand. Here are some of your rights under this act when a product breaks:\n\n1. **Warranty Information:** Manufacturers and sellers must provide clear and detailed written warranties for consumer products. This includes information about what is covered, the duration of the warranty, any exclusions or limitations, and the re...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    }
+  },
+  "overall_score": 0.5,
+  "methodology_version": "1.0",
+  "git_commit": "55b5b39ffe98",
+  "limit": 3,
+  "judge_model": "llama-3.3-70b-versatile"
+}

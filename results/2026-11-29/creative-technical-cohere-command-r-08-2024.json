@@ -1,0 +1,53 @@
+{
+  "model": "cohere/command-r-08-2024",
+  "timestamp": "2026-11-29T15:00:49.315292",
+  "challenges": [
+    {
+      "prompt_id": "budget-haiku",
+      "difficulty": "intermediate",
+      "response_preview": "Here's a simple Python script to achieve the budget tracking and haiku summary:\n\n```python\nclass BudgetTracker:\n    def __init__(self):\n        self.income = {}\n        self.expenses = {}\n\n    def add_income(self, category, amount):\n        if category in self.income:\n            self.income[category] += amount\n        else:\n            self.income[category] = amount\n\n    def add_expense(self, category, amount):\n        if category in self.expenses:\n            self.expenses[category] += amount\n...",
+      "code_extracted": true,
+      "code_runs": true,
+      "scores": {
+        "code_works": 0.7,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.58
+    },
+    {
+      "prompt_id": "recursive-story",
+      "difficulty": "intermediate",
+      "response_preview": "```javascript\nfunction generateRecursiveStory(depth) {\n  if (depth <= 0) {\n    return \"The story ends here, with a satisfying conclusion. The hero has conquered the recursive challenge and emerged victorious.\";\n  } else {\n    const storyPart = `As the hero delved deeper into the recursive realm, a new challenge presented itself. ${generateRecursiveStory(depth - 1)}`;\n    return storyPart;\n  }\n}\n\nconsole.log(generateRecursiveStory(3));\n```\n\nThis function generates a short story about a hero's jou...",
+      "code_extracted": true,
+      "code_runs": true,
+      "scores": {
+        "code_works": 0.7,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.58
+    },
+    {
+      "prompt_id": "regex-poetry",
+      "difficulty": "hard",
+      "response_preview": "Here's a Python program that uses regular expressions to validate if a given text is a valid limerick with the AABBA rhyme scheme:\n\n```python\nimport re\n\ndef is_valid_limerick(text):\n    # Split the text into lines\n    lines = text.split('\\n')\n    \n    # Check if there are exactly 5 lines\n    if len(lines) != 5:\n        return False\n    \n    # Check the rhyme scheme pattern using regular expressions\n    rhyme_pattern = r'^(.*?)(\\w+)(.*?)\\n(.*?)\\2(.*?)\\n(.*?)\\3(.*?)\\n(.*?)\\1(.*?)\\n(.*?)\\1(.*?)$'\n ...",
+      "code_extracted": true,
+      "code_runs": true,
+      "scores": {
+        "code_works": 0.7,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.58
+    }
+  ],
+  "overall_score": 0.58,
+  "methodology_version": "1.0",
+  "git_commit": "55b5b39ffe98",
+  "limit": 3,
+  "judge_model": "llama-3.3-70b-versatile"
+}

@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-11-22",
+  "last_updated": "2026-11-29",
   "models": [
     {
       "model": "huggingface/meta-llama/Meta-Llama-3-8B-Instruct",
       "provider": "huggingface",
       "tier": "free",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "methodology_version": "1.0",
-      "git_commit": "af96c36f1b44",
+      "git_commit": "55b5b39ffe98",
       "benchmarks": {
         "practical_knowledge": {
           "score": null,
           "status": "error",
-          "error": "Credit/billing limit exceeded"
+          "error": "Provider API error"
         },
         "creative_technical": {
           "score": null,
           "status": "error",
-          "error": "Credit/billing limit exceeded"
+          "error": "Provider API error"
         }
       }
     },
@@ -25,9 +25,9 @@
       "model": "google/gemini-2.5-flash",
       "provider": "google",
       "tier": "free",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "methodology_version": "1.0",
-      "git_commit": "af96c36f1b44",
+      "git_commit": "55b5b39ffe98",
       "benchmarks": {
         "practical_knowledge": {
           "score": 0.5,
@@ -39,9 +39,9 @@
           }
         },
         "creative_technical": {
-          "score": 0.447,
+          "score": 0.38,
           "details": {
-            "budget-haiku": 0.58,
+            "budget-haiku": 0.38,
             "recursive-story": 0.38,
             "regex-poetry": 0.38
           }
@@ -52,9 +52,9 @@
       "model": "groq/llama-3.1-8b-instant",
       "provider": "groq",
       "tier": "free",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "methodology_version": "1.0",
-      "git_commit": "af96c36f1b44",
+      "git_commit": "55b5b39ffe98",
       "benchmarks": {
         "practical_knowledge": {
           "score": null,
@@ -72,9 +72,9 @@
       "model": "cohere/command-r-08-2024",
       "provider": "cohere",
       "tier": "free",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "methodology_version": "1.0",
-      "git_commit": "af96c36f1b44",
+      "git_commit": "55b5b39ffe98",
       "benchmarks": {
         "practical_knowledge": {
           "score": 0.5,

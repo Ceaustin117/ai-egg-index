@@ -1,0 +1,53 @@
+{
+  "model": "google/gemini-2.5-flash",
+  "timestamp": "2026-11-29T14:56:12.676305",
+  "challenges": [
+    {
+      "prompt_id": "budget-haiku",
+      "difficulty": "intermediate",
+      "response_preview": "This Python budget tracker helps you manage your finances by tracking income and expenses with categories. It calculates monthly totals and, uniquely, presents your monthly financial summary as a haiku poem (5-7-5 syllables).\n\nThe haiku generation uses predefined phrases that fit the syllable structure, adapting to whether you've saved, overspent, or balanced your budget for the month.\n\n```python\n",
+      "code_extracted": false,
+      "code_runs": false,
+      "scores": {
+        "code_works": 0.2,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.38
+    },
+    {
+      "prompt_id": "recursive-story",
+      "difficulty": "intermediate",
+      "response_preview": "Here's a JavaScript function that generates a short story about recursion, using recursion itself to build the narrative.\n\n```javascript\n/**\n * Generates a short story about recursion, where the story's progression\n * is driven by recursive function calls.\n *\n * @param {number} [level=0] - The current depth of recursion. Starts at 0.\n * @param",
+      "code_extracted": true,
+      "code_runs": false,
+      "scores": {
+        "code_works": 0.2,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.38
+    },
+    {
+      "prompt_id": "regex-poetry",
+      "difficulty": "hard",
+      "response_preview": "Okay, this is a fun and challenging request! The constraint \"using only regular expressions\" for limerick validation, especially for rhyme, forces us to make some significant compromises and assumptions.\n\n**Key Limitations of a Regex-Only Approach for Limerick Validation:**\n\n1.  **Rhyme Scheme (AABBA):** Regular expressions *cannot* understand phonetic sounds. The only way to \"check",
+      "code_extracted": false,
+      "code_runs": false,
+      "scores": {
+        "code_works": 0.2,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.38
+    }
+  ],
+  "overall_score": 0.38,
+  "methodology_version": "1.0",
+  "git_commit": "55b5b39ffe98",
+  "limit": 3,
+  "judge_model": "llama-3.3-70b-versatile"
+}
