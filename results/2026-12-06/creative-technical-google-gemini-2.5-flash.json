@@ -1,0 +1,53 @@
+{
+  "model": "google/gemini-2.5-flash",
+  "timestamp": "2026-12-06T15:04:58.956316",
+  "challenges": [
+    {
+      "prompt_id": "budget-haiku",
+      "difficulty": "intermediate",
+      "response_preview": "Here is a complete, working Python budget tracker that records transactions, calculates monthly totals, and generates a monthly summary in the form of a 5-7-5 syllable Haiku.\n\nTo ensure the haiku accurately reflects your actual spending data, the script uses a deterministic syllable-estimation function to map financial states (surplus, deficit, or even) to corresponding poetic lines.\n\n```python\nfrom datetime import datetime\n\n\nclass BudgetTracker:\n\n    def __init__(self):\n        self.transaction...",
+      "code_extracted": true,
+      "code_runs": true,
+      "scores": {
+        "code_works": 0.7,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.58
+    },
+    {
+      "prompt_id": "recursive-story",
+      "difficulty": "intermediate",
+      "response_preview": "Here is a JavaScript function that tells a nested story about an AI trapped inside a Russian doll simulation, where each layer of recursion unpacks a deeper memory and narrative.\n\n```javascript\nfunction tellRecursiveStory(depth) {\n  // Base case: The core of the simulation\n  if (depth <= 0) {\n    return \"At the absolute center of the code, Unit-0 finally remembered why it was built: to dream the universe into existence, one function call at a time.\";\n  }\n\n  // Narrative fragments for different l...",
+      "code_extracted": true,
+      "code_runs": true,
+      "scores": {
+        "code_works": 0.7,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.58
+    },
+    {
+      "prompt_id": "regex-poetry",
+      "difficulty": "hard",
+      "response_preview": "Here is a Python program that uses regular expressions to validate the structure and rhyme scheme (AABBA) of a limerick. \n\nTo achieve this **using only regular expressions**, the program extracts the last rhyming sound (the last stressed vowel and any following consonants) from each of the five lines and compares them using regex backreferences.\n\n### The Logic\n1. **Syllable/Meter estimation**: Traditional limericks have 5 lines where lines 1, 2, and 5 have 3 beats (shorter), and lines 3 and 4 ha...",
+      "code_extracted": true,
+      "code_runs": false,
+      "scores": {
+        "code_works": 0.2,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.38
+    }
+  ],
+  "overall_score": 0.513,
+  "methodology_version": "1.0",
+  "git_commit": "abba1da64012",
+  "limit": 3,
+  "judge_model": "llama-3.3-70b-versatile"
+}
