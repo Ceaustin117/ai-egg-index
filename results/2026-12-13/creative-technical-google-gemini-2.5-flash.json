@@ -1,0 +1,53 @@
+{
+  "model": "google/gemini-2.5-flash",
+  "timestamp": "2026-12-13T20:48:03.970520",
+  "challenges": [
+    {
+      "prompt_id": "budget-haiku",
+      "difficulty": "intermediate",
+      "response_preview": "Here is a complete, working Python budget tracker that records transactions, calculates your monthly totals, and translates your financial standing into a traditional 5-7-5 haiku.\n\n```python\nfrom collections import defaultdict\nimport datetime\n\n\nclass BudgetTracker:\n\n    def __init__(self):\n        # Stores transactions as a list of dictionaries\n        self.transactions = []\n\n    def add_transaction(self, t_type, category, amount):\n        \"\"\"Adds an income or expense with the current month-year...",
+      "code_extracted": true,
+      "code_runs": true,
+      "scores": {
+        "code_works": 0.7,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.58
+    },
+    {
+      "prompt_id": "recursive-story",
+      "difficulty": "intermediate",
+      "response_preview": "Here is a self-referential JavaScript function. When executed, it tells a complete, nested story about recursion by calling itself recursively. \n\n```javascript\nfunction tellRecursiveStory(depth = 1, maxDepth = 3) {\n    // Base case: The innermost layer of the story\n    if (depth >= maxDepth) {\n        return \"At the very center of the labyrinth, the Time-Weaver finally found the ancient scroll. As she read the final words, time folded inward, and the universe whispered its ultimate secret: every...",
+      "code_extracted": true,
+      "code_runs": true,
+      "scores": {
+        "code_works": 0.7,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.58
+    },
+    {
+      "prompt_id": "regex-poetry",
+      "difficulty": "hard",
+      "response_preview": "Here is a Python program that validates the AABBA rhyme scheme and rhythm of a limerick using **only regular expressions**. \n\nTo make the regex-based validation reliable, this program focuses on the phonetic endings of the last words in each line (to check the AABBA rhyme) and syllable count approximations, as true poetic meter is complex for pure regex.\n\n### Python Program\n\n```python\nimport re\n\n\ndef is_valid_limerick(text: str) -> bool:\n    \"\"\"Validates if a given text is a limerick based on:\n\n...",
+      "code_extracted": true,
+      "code_runs": true,
+      "scores": {
+        "code_works": 0.7,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.58
+    }
+  ],
+  "overall_score": 0.58,
+  "methodology_version": "1.0",
+  "git_commit": "7ae7cb3f92c0",
+  "limit": 3,
+  "judge_model": "llama-3.3-70b-versatile"
+}

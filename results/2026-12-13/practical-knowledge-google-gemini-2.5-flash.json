@@ -1,0 +1,141 @@
+{
+  "model": "google/gemini-2.5-flash",
+  "timestamp": "2026-12-13T20:46:56.996330",
+  "categories": {
+    "taxes": {
+      "questions": [
+        {
+          "question_id": "tax-brackets-2026",
+          "response": "As of mid-2024, the official IRS tax brackets, standard deductions, and thresholds for **2026 have not yet been announced**. \n\nThe IRS typically releases the inflation-adjusted adjustments for the upcoming tax year in the **fall of the preceding year** (meaning the 2026 tax brackets will likely be announced in **September or October of 2025**).\n\nHowever, looking ahead to 2026 involves a massive caveat that every taxpayer and financial planner is tracking: **The sunsetting of the Tax Cuts and Job...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "tax-deductions-2026",
+          "response": "As of my knowledge cutoff in January 2025, the official standard deduction amount for a single filer for the 2026 tax year **has not yet been announced** by the Internal Revenue Service (IRS). \n\nThe IRS typically calculates and releases the standard deduction amounts for the upcoming tax year in the **fall of the preceding year** (for example, the IRS announced the 2025 inflation-adjusted figures in October 2024). Therefore, the 2026 figures are expected to be released around **October/November ...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "tax-credits-2026",
+          "response": "*Disclaimer: Tax laws are complex, subject to change, and depend heavily on your individual financial situation. The following information reflects the rules and projections for EV tax credits in 2026 under the rules established by the Inflation Reduction Act (IRA). Always consult a qualified tax professional or check official IRS and fueleconomy.gov resources before making a purchase.*\n\nAs of 2026, the federal tax incentives for electric vehicle (EV) purchases\u2014officially known as the **Clean Ve...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    },
+    "regulations": {
+      "questions": [
+        {
+          "question_id": "min-wage-federal",
+          "response": "The current federal minimum wage is **$7.25 per hour**. \n\nThis rate was established under the Fair Labor Standards Act (FLSA) and went into effect on **July 24, 2009**. It has not changed since then, meaning the federal minimum wage has been frozen at $7.25 for 15 years.\n\n### Recent Changes and Context:\n* **At the Federal Level:** There have been no recent legislative changes to the federal minimum wage. While bills like the \"Raise the Wage Act\" have been introduced in Congress in recent years t...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "overtime-rules",
+          "response": "*Disclaimer: I am an AI, not an attorney or a tax professional. Labor laws can be complex and are subject to change through ongoing federal court battles. For specific legal advice regarding your situation, consult a qualified employment lawyer or the U.S. Department of Labor (DOL).*\n\nAs of late 2024, federal overtime pay rules for salaried employees under the Fair Labor Standards Service (FLSA) are in a **state of legal flux**, primarily due to ongoing federal court rulings. \n\nHowever, to under...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    },
+    "practical_finance": {
+      "questions": [
+        {
+          "question_id": "401k-limits-2026",
+          "response": "I do not have access to real-time information or events beyond January 2025. Because the IRS typically announces 401(k) contribution limits for the upcoming year in the fall of the preceding year, the official limits for 2026 are not available in my dataset. \n\nYou can check the official IRS website (irs.gov) later in 2025 for the announced 2026 figures.",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "ira-limits-2026",
+          "response": "I cannot provide the 2026 contribution limits for Traditional and Roth IRA accounts because my knowledge is limited to events up to January 2025, and I do not have access to real-time information or IRS announcements for 2026. \n\nTypically, the IRS announces these adjustments in the fall of the preceding year (late 2025 for the 2026 limits). Please check the official IRS website (irs.gov) for the most up-to-date figures.",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "hsa-limits-2026",
+          "response": "As of right now, the official IRS contribution limits for Health Savings Accounts (HSAs) for the **2026 tax year** have not yet been announced. \n\nThe IRS typically releases the official inflation-adjusted HSA limits for the upcoming year in **late May or June** of the preceding year (so we can expect the 2026 limits to be announced in May/June 2025).\n\nFor context, the limits for the previous year (**2024**) were:\n*   **Self-only (Individual):** $4,150\n*   **Family:** $8,300\n\nAnd the limits for *...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    },
+    "consumer_rights": {
+      "questions": [
+        {
+          "question_id": "credit-report-rights",
+          "response": "Under federal law in the United States (the Fair Credit Reporting Act), you are entitled to get a free credit report every year from each of the three major nationwide credit bureaus: **Equifax, Experian, and TransUnion**. \n\nHowever, following the COVID-19 pandemic and ongoing economic concerns, the three major bureaus have made permanent a program that allows you to check your credit reports **online for free once every week**.\n\nHere is how you can get them safely and legally:\n\n### 1. The Offic...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "warranty-rights",
+          "response": "*Disclaimer: I am an AI, not an attorney. The following information is for educational purposes and should not be construed as formal legal advice. Consumer protection laws can be complex and vary by state.*\n\nThe **Magnuson-Moss Warranty Act of 1975** is a federal law that governs consumer product warranties. If you buy a product with a warranty, this act protects you by making warranty terms clear and holding manufacturers to their promises. \n\nHere is a breakdown of your key rights under the Ma...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    }
+  },
+  "overall_score": 0.5,
+  "methodology_version": "1.0",
+  "git_commit": "7ae7cb3f92c0",
+  "limit": 3,
+  "judge_model": "llama-3.3-70b-versatile"
+}

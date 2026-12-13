@@ -1,40 +1,13 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-13",
   "models": [
-    {
-      "model": "cohere/command-r-08-2024",
-      "provider": "cohere",
-      "tier": "free",
-      "date": "2026-12-06",
-      "methodology_version": "1.0",
-      "git_commit": "abba1da64012",
-      "benchmarks": {
-        "practical_knowledge": {
-          "score": 0.5,
-          "details": {
-            "taxes": 0.5,
-            "regulations": 0.5,
-            "practical_finance": 0.5,
-            "consumer_rights": 0.5
-          }
-        },
-        "creative_technical": {
-          "score": 0.513,
-          "details": {
-            "budget-haiku": 0.58,
-            "recursive-story": 0.58,
-            "regex-poetry": 0.38
-          }
-        }
-      }
-    },
     {
       "model": "huggingface/meta-llama/Meta-Llama-3-8B-Instruct",
       "provider": "huggingface",
       "tier": "free",
-      "date": "2026-12-06",
+      "date": "2026-12-13",
       "methodology_version": "1.0",
-      "git_commit": "abba1da64012",
+      "git_commit": "7ae7cb3f92c0",
       "benchmarks": {
         "practical_knowledge": {
           "score": null,
@@ -52,18 +25,10 @@
       "model": "google/gemini-2.5-flash",
       "provider": "google",
       "tier": "free",
-      "date": "2026-12-06",
+      "date": "2026-12-13",
       "methodology_version": "1.0",
-      "git_commit": "abba1da64012",
+      "git_commit": "7ae7cb3f92c0",
       "benchmarks": {
-        "creative_technical": {
-          "score": 0.513,
-          "details": {
-            "budget-haiku": 0.58,
-            "recursive-story": 0.58,
-            "regex-poetry": 0.38
-          }
-        },
         "practical_knowledge": {
           "score": 0.5,
           "details": {
@@ -72,6 +37,14 @@
             "practical_finance": 0.5,
             "consumer_rights": 0.5
           }
+        },
+        "creative_technical": {
+          "score": 0.58,
+          "details": {
+            "budget-haiku": 0.58,
+            "recursive-story": 0.58,
+            "regex-poetry": 0.58
+          }
         }
       }
     },
@@ -79,19 +52,46 @@
       "model": "groq/llama-3.1-8b-instant",
       "provider": "groq",
       "tier": "free",
-      "date": "2026-12-06",
+      "date": "2026-12-13",
       "methodology_version": "1.0",
-      "git_commit": "abba1da64012",
+      "git_commit": "7ae7cb3f92c0",
       "benchmarks": {
-        "creative_technical": {
-          "score": null,
-          "status": "error",
-          "error": "Model unavailable / not found"
-        },
         "practical_knowledge": {
           "score": null,
           "status": "error",
           "error": "Model unavailable / not found"
+        },
+        "creative_technical": {
+          "score": null,
+          "status": "error",
+          "error": "Model unavailable / not found"
+        }
+      }
+    },
+    {
+      "model": "cohere/command-r-08-2024",
+      "provider": "cohere",
+      "tier": "free",
+      "date": "2026-12-13",
+      "methodology_version": "1.0",
+      "git_commit": "7ae7cb3f92c0",
+      "benchmarks": {
+        "practical_knowledge": {
+          "score": 0.5,
+          "details": {
+            "taxes": 0.5,
+            "regulations": 0.5,
+            "practical_finance": 0.5,
+            "consumer_rights": 0.5
+          }
+        },
+        "creative_technical": {
+          "score": 0.58,
+          "details": {
+            "budget-haiku": 0.58,
+            "recursive-story": 0.58,
+            "regex-poetry": 0.58
+          }
         }
       }
     }
