@@ -1,0 +1,53 @@
+{
+  "model": "google/gemini-2.5-flash",
+  "timestamp": "2026-12-20T11:31:39.651902",
+  "challenges": [
+    {
+      "prompt_id": "budget-haiku",
+      "difficulty": "intermediate",
+      "response_preview": "Here is a complete, working Python budget tracker that records transactions, calculates monthly totals, and uses a creative heuristic to generate a 5-7-5 syllable Haiku summarizing your financial month.\n\n```python\nfrom datetime import datetime\n\n\nclass BudgetTracker:\n\n    def __init__(self):\n        self.transactions = []\n\n    def add_transaction(self, date_str, amount, category, t_type):\n        \"\"\"Adds income or expense. Date format: YYYY-MM\"\"\"\n        try:\n            # Validate date format (Y...",
+      "code_extracted": true,
+      "code_runs": true,
+      "scores": {
+        "code_works": 0.7,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.58
+    },
+    {
+      "prompt_id": "recursive-story",
+      "difficulty": "intermediate",
+      "response_preview": "Here is a JavaScript function that tells a nested Russian-doll style story about a little robot exploring a labyrinth of memories, using recursion to drive the narrative.\n\n```javascript\nfunction tellRecursiveStory(depth = 3, currentLayer = 1) {\n    // Base case: The deepest layer of the story\n    if (currentLayer === depth) {\n        return `At the absolute center of the core, Unit-7 found the final file: a blinking cursor that simply typed, \"Awake.\"`;\n    }\n\n    // Narrative components based on...",
+      "code_extracted": true,
+      "code_runs": true,
+      "scores": {
+        "code_works": 0.7,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.58
+    },
+    {
+      "prompt_id": "regex-poetry",
+      "difficulty": "hard",
+      "response_preview": "Here is a Python program that validates the AABBA rhyme scheme and rhythm of a limerick using **only regular expressions**. \n\nTo make this work purely with regex, the program uses the Carnegie Mellon University Pronouncing Dictionary (CMU Pronouncing Dictionary) to convert the last words of each line into their phonemes, and then applies a complex regular expression to match the rhyming patterns (AABBA) and syllable counts (traditionally 8-9 for lines 1, 2, and 5; 5-6 for lines 3 and 4).\n\n### Pr...",
+      "code_extracted": true,
+      "code_runs": false,
+      "scores": {
+        "code_works": 0.2,
+        "meets_requirements": 0.5,
+        "creative_output": 0.5,
+        "explanation": "Could not parse judge response"
+      },
+      "weighted_score": 0.38
+    }
+  ],
+  "overall_score": 0.513,
+  "methodology_version": "1.0",
+  "git_commit": "db25292f6c4c",
+  "limit": 3,
+  "judge_model": "llama-3.3-70b-versatile"
+}

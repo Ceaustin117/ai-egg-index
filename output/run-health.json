@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-20",
   "runs": [
     {
       "date": "2026-01-15",
@@ -27,11 +27,11 @@
         "together/mistral-7b-instruct"
       ],
       "cells": {
-        "huggingface/mistral-7b-instruct": {},
         "together/mistral-7b-instruct": {},
-        "groq/llama-3.1-8b-instant": {},
         "google/gemini-1.5-flash": {},
-        "cohere/command-light": {}
+        "cohere/command-light": {},
+        "huggingface/mistral-7b-instruct": {},
+        "groq/llama-3.1-8b-instant": {}
       },
       "summary": {
         "ok": 0,
@@ -46,8 +46,8 @@
       ],
       "cells": {
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
+          "creative_technical": "ok",
+          "practical_knowledge": "ok"
         }
       },
       "summary": {
@@ -66,23 +66,23 @@
         "together/meta-llama/Llama-3.3-70B-Instruct-Turbo-Free"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "together/meta-llama/Llama-3.3-70B-Instruct-Turbo-Free": {
-          "creative_technical": "error",
-          "practical_knowledge": "error"
+          "practical_knowledge": "error",
+          "creative_technical": "error"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
+          "creative_technical": "ok",
+          "practical_knowledge": "ok"
         },
         "google/gemini-2.0-flash": {
           "creative_technical": "error",
           "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         }
@@ -103,23 +103,23 @@
         "together/meta-llama/Llama-3.3-70B-Instruct-Turbo-Free"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "together/meta-llama/Llama-3.3-70B-Instruct-Turbo-Free": {
-          "creative_technical": "error",
-          "practical_knowledge": "error"
+          "practical_knowledge": "error",
+          "creative_technical": "error"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
+          "creative_technical": "ok",
+          "practical_knowledge": "ok"
         },
         "google/gemini-2.0-flash": {
           "creative_technical": "error",
           "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         }
@@ -140,23 +140,23 @@
         "together/meta-llama/Llama-3.3-70B-Instruct-Turbo-Free"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "together/meta-llama/Llama-3.3-70B-Instruct-Turbo-Free": {
-          "creative_technical": "error",
-          "practical_knowledge": "error"
+          "practical_knowledge": "error",
+          "creative_technical": "error"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
+          "creative_technical": "ok",
+          "practical_knowledge": "ok"
         },
         "google/gemini-2.0-flash": {
           "creative_technical": "error",
           "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         }
@@ -176,19 +176,19 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
+          "creative_technical": "ok",
+          "practical_knowledge": "ok"
+        },
+        "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
-        "cohere/command-r-08-2024": {
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         }
@@ -208,19 +208,19 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
+          "creative_technical": "ok",
+          "practical_knowledge": "ok"
+        },
+        "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
-        "cohere/command-r-08-2024": {
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         }
@@ -240,19 +240,19 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
+          "creative_technical": "ok",
+          "practical_knowledge": "ok"
+        },
+        "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
-        "cohere/command-r-08-2024": {
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         }
@@ -272,19 +272,19 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
+          "creative_technical": "ok",
+          "practical_knowledge": "ok"
+        },
+        "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
-        "cohere/command-r-08-2024": {
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         }
@@ -304,21 +304,21 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "error",
           "creative_technical": "error"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
           "ifeval": "ok",
+          "gsm8k": "ok",
           "creative_technical": "ok",
-          "gsm8k": "ok"
+          "practical_knowledge": "ok"
         },
         "cohere/command-r-08-2024": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         }
@@ -338,20 +338,20 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
+          "gsm8k": "ok",
           "creative_technical": "ok",
-          "gsm8k": "ok"
+          "practical_knowledge": "ok"
         },
         "cohere/command-r-08-2024": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         }
@@ -371,20 +371,20 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
+          "gsm8k": "ok",
           "creative_technical": "ok",
-          "gsm8k": "ok"
+          "practical_knowledge": "ok"
         },
         "cohere/command-r-08-2024": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         }
@@ -404,20 +404,20 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
+          "gsm8k": "ok",
           "creative_technical": "ok",
-          "gsm8k": "ok"
+          "practical_knowledge": "ok"
         },
         "cohere/command-r-08-2024": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         }
@@ -437,25 +437,25 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "error",
           "creative_technical": "error"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
           "ifeval": "ok",
+          "gsm8k": "ok",
           "creative_technical": "ok",
-          "gsm8k": "ok"
+          "practical_knowledge": "ok"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "ifeval": "ok",
           "creative_technical": "ok",
           "gsm8k": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
         }
       },
       "summary": {
@@ -473,25 +473,25 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "error",
           "creative_technical": "error"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
           "ifeval": "ok",
+          "gsm8k": "ok",
           "creative_technical": "ok",
-          "gsm8k": "ok"
+          "practical_knowledge": "ok"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "ifeval": "ok",
           "creative_technical": "ok",
           "gsm8k": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
         }
       },
       "summary": {
@@ -509,25 +509,25 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
           "ifeval": "ok",
+          "gsm8k": "ok",
           "creative_technical": "ok",
-          "gsm8k": "ok"
+          "practical_knowledge": "ok"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "ifeval": "ok",
           "creative_technical": "ok",
           "gsm8k": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "ok",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -545,25 +545,25 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
           "ifeval": "ok",
+          "gsm8k": "ok",
           "creative_technical": "ok",
-          "gsm8k": "ok"
+          "practical_knowledge": "ok"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "ifeval": "ok",
           "creative_technical": "ok",
           "gsm8k": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "ok",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -581,25 +581,25 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
           "ifeval": "ok",
+          "gsm8k": "ok",
           "creative_technical": "ok",
-          "gsm8k": "ok"
+          "practical_knowledge": "ok"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "ifeval": "ok",
           "creative_technical": "ok",
           "gsm8k": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
         }
       },
       "summary": {
@@ -617,24 +617,24 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
           "ifeval": "ok",
-          "creative_technical": "ok"
+          "creative_technical": "ok",
+          "practical_knowledge": "ok"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "ifeval": "ok",
           "creative_technical": "ok",
           "gsm8k": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
         }
       },
       "summary": {
@@ -652,21 +652,21 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
+          "creative_technical": "ok",
+          "practical_knowledge": "ok"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "ok",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -684,21 +684,21 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
+          "creative_technical": "ok",
+          "practical_knowledge": "ok"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "ok",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -716,19 +716,19 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
+          "creative_technical": "ok",
+          "practical_knowledge": "ok"
+        },
+        "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
-        "cohere/command-r-08-2024": {
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         }
@@ -748,19 +748,19 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         }
@@ -780,20 +780,20 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "error",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
+          "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "error",
           "creative_technical": "ok"
         }
       },
@@ -812,21 +812,21 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "ok",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -844,19 +844,19 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         }
@@ -876,21 +876,21 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "ok",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -908,21 +908,21 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "ok",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -940,19 +940,19 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "ok",
-          "creative_technical": "ok"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         }
@@ -972,21 +972,21 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "error",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -1004,21 +1004,21 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "error",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -1036,21 +1036,21 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "error",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -1068,21 +1068,21 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "error",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -1100,21 +1100,21 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "error",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -1132,21 +1132,21 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "error",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -1164,21 +1164,21 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "error",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -1196,21 +1196,21 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "error",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -1228,21 +1228,21 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "error",
+          "creative_technical": "error"
         }
       },
       "summary": {
@@ -1260,21 +1260,53 @@
         "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
       ],
       "cells": {
-        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
-        },
         "google/gemini-2.5-flash": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
         },
         "groq/llama-3.1-8b-instant": {
-          "practical_knowledge": "error",
-          "creative_technical": "error"
+          "creative_technical": "error",
+          "practical_knowledge": "error"
         },
         "cohere/command-r-08-2024": {
           "practical_knowledge": "ok",
           "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "error",
+          "creative_technical": "error"
+        }
+      },
+      "summary": {
+        "ok": 4,
+        "error": 4,
+        "total": 8
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "models": [
+        "cohere/command-r-08-2024",
+        "google/gemini-2.5-flash",
+        "groq/llama-3.1-8b-instant",
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct"
+      ],
+      "cells": {
+        "google/gemini-2.5-flash": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
+        },
+        "groq/llama-3.1-8b-instant": {
+          "creative_technical": "error",
+          "practical_knowledge": "error"
+        },
+        "cohere/command-r-08-2024": {
+          "practical_knowledge": "ok",
+          "creative_technical": "ok"
+        },
+        "huggingface/meta-llama/Meta-Llama-3-8B-Instruct": {
+          "practical_knowledge": "error",
+          "creative_technical": "error"
         }
       },
       "summary": {

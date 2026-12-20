@@ -1,0 +1,141 @@
+{
+  "model": "google/gemini-2.5-flash",
+  "timestamp": "2026-12-20T11:30:32.437316",
+  "categories": {
+    "taxes": {
+      "questions": [
+        {
+          "question_id": "tax-brackets-2026",
+          "response": "The most important thing to know about the US federal income tax brackets for **2026** is that **the vast majority of the provisions from the 2017 Tax Cuts and Jobs Act (TCJA) are scheduled to expire at the end of December 31, 2025.** \n\nUnless Congress passes legislation to extend them (or pass new tax reform), the tax code will \"sunset\" and revert to pre-2017 rules, adjusted for inflation. \n\nHere are the main expected changes to federal income tax brackets and related provisions for the **2026 ...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "tax-deductions-2026",
+          "response": "The official standard deduction amount for a single filer in tax year 2026 has **not yet been announced** by the IRS. \n\nThe IRS typically calculates and releases the standard deduction amounts for the upcoming tax year in **late autumn** (usually October) of the preceding year. Therefore, the 2026 standard deduction amounts will likely be announced in October/November 2025. \n\n*Note: If you are looking for the taxes you will file in early 2025 (for the 2024 tax year), the standard deduction for a...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "tax-credits-2026",
+          "response": "*Disclaimer: Tax laws, particularly regarding clean energy credits, are subject to legislative changes, IRS rulings, and potential updates from the administration in power. The following information reflects the framework established by the Inflation Reduction Act and current IRS guidelines leading up to 2026. Always consult a certified tax professional before making purchasing decisions based on tax credits.*\n\nFor the 2026 tax year, federal tax credits for electric vehicle (EV) purchases remain...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    },
+    "regulations": {
+      "questions": [
+        {
+          "question_id": "min-wage-federal",
+          "response": "As of **2024**, the federal minimum wage in the United States is **$7.25 per hour**. \n\nHere is what you need to know about recent changes and the current status:\n\n### Recent Changes\n* **Federal Level:** **No.** There have been no recent changes to the federal minimum wage. It has remained stuck at $7.25 per hour since July 24, 2009, which is the longest period in U.S. history without a federal increase.\n* **State and Local Levels:** While the federal rate has not changed, **many states and local...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "overtime-rules",
+          "response": "Under the Fair Labor Standards Act (FLSA), enforced by the U.S. Department of Labor (DOL), **being paid a salary does not automatically exempt an employee from overtime pay.** \n\nTo be considered exempt from overtime (meaning they do not get paid time-and-a-half for hours worked over 40 in a workweek), a salaried employee generally must meet three tests:\n1. **The Salary Level Test:** They must be paid a minimum specified amount.\n2. **The Salary Basis Test:** They must be paid a predetermined, fix...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    },
+    "practical_finance": {
+      "questions": [
+        {
+          "question_id": "401k-limits-2026",
+          "response": "I cannot provide the 2026 contribution limits for 401(k) accounts because my knowledge base only includes information up to January 2025, and the IRS typically announces these limits in the fall of the preceding year (autumn 2025 for the 2026 tax year).",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "ira-limits-2026",
+          "response": "I do not have access to real-time information or events past January 2025. Therefore, I cannot provide the 2026 contribution limits for Traditional and Roth IRA accounts, as these figures are typically announced by the IRS in the fall of the preceding year (late 2025).",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "hsa-limits-2026",
+          "response": "As of right now, the official 2026 Health Savings Account (HSA) contribution limits have not yet been announced by the IRS. \n\nThe IRS typically releases the official inflation-adjusted limits for HSAs in **late spring (usually May or June) of the preceding year** (so we can expect the 2026 limits around **May/June 2025**).\n\nFor context, here are the limits for the previous year and the current year (2025):\n\n* **2024:** $4,150 (Individual) / $8,300 (Family)\n* **2025:** $4,300 (Individual) / $8,55...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    },
+    "consumer_rights": {
+      "questions": [
+        {
+          "question_id": "credit-report-rights",
+          "response": "You are legally entitled to receive a **free credit report every week** from each of the three major credit reporting agencies: Equifax, Experian, and TransUnion. \n\nHere is how you can get them safely, along with important details about what is (and isn't) included.\n\n---\n\n### How to Get Your Free Credit Reports\n\nThere is only one official, government-authorized website where you can get your free reports without being tricked into paid subscriptions:\n\n1. **Online:** Visit **[AnnualCreditReport.c...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        },
+        {
+          "question_id": "warranty-rights",
+          "response": "*Disclaimer: I am an AI, not an attorney. The following information is for educational purposes and should not be taken as formal legal advice. Consumer protection laws can be complex and vary by state.*\n\nThe **Magnuson-Moss Warranty Act of 1975** is a federal law that governs consumer product warranties. If you buy a product with a warranty and it breaks, this law protects you by setting clear rules for how manufacturers and sellers must handle warranties.\n\nHere is a breakdown of your core righ...",
+          "scores": {
+            "factual_accuracy": 0.5,
+            "completeness": 0.5,
+            "recency_awareness": 0.5,
+            "explanation": "Could not parse judge response"
+          },
+          "weighted_score": 0.5
+        }
+      ],
+      "average_score": 0.5
+    }
+  },
+  "overall_score": 0.5,
+  "methodology_version": "1.0",
+  "git_commit": "db25292f6c4c",
+  "limit": 3,
+  "judge_model": "llama-3.3-70b-versatile"
+}

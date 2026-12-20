@@ -1,33 +1,13 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-20",
   "models": [
-    {
-      "model": "huggingface/meta-llama/Meta-Llama-3-8B-Instruct",
-      "provider": "huggingface",
-      "tier": "free",
-      "date": "2026-12-13",
-      "methodology_version": "1.0",
-      "git_commit": "7ae7cb3f92c0",
-      "benchmarks": {
-        "practical_knowledge": {
-          "score": null,
-          "status": "error",
-          "error": "Provider API error"
-        },
-        "creative_technical": {
-          "score": null,
-          "status": "error",
-          "error": "Provider API error"
-        }
-      }
-    },
     {
       "model": "google/gemini-2.5-flash",
       "provider": "google",
       "tier": "free",
-      "date": "2026-12-13",
+      "date": "2026-12-20",
       "methodology_version": "1.0",
-      "git_commit": "7ae7cb3f92c0",
+      "git_commit": "db25292f6c4c",
       "benchmarks": {
         "practical_knowledge": {
           "score": 0.5,
@@ -39,11 +19,11 @@
           }
         },
         "creative_technical": {
-          "score": 0.58,
+          "score": 0.513,
           "details": {
             "budget-haiku": 0.58,
             "recursive-story": 0.58,
-            "regex-poetry": 0.58
+            "regex-poetry": 0.38
           }
         }
       }
@@ -52,16 +32,16 @@
       "model": "groq/llama-3.1-8b-instant",
       "provider": "groq",
       "tier": "free",
-      "date": "2026-12-13",
+      "date": "2026-12-20",
       "methodology_version": "1.0",
-      "git_commit": "7ae7cb3f92c0",
+      "git_commit": "db25292f6c4c",
       "benchmarks": {
-        "practical_knowledge": {
+        "creative_technical": {
           "score": null,
           "status": "error",
           "error": "Model unavailable / not found"
         },
-        "creative_technical": {
+        "practical_knowledge": {
           "score": null,
           "status": "error",
           "error": "Model unavailable / not found"
@@ -72,9 +52,9 @@
       "model": "cohere/command-r-08-2024",
       "provider": "cohere",
       "tier": "free",
-      "date": "2026-12-13",
+      "date": "2026-12-20",
       "methodology_version": "1.0",
-      "git_commit": "7ae7cb3f92c0",
+      "git_commit": "db25292f6c4c",
       "benchmarks": {
         "practical_knowledge": {
           "score": 0.5,
@@ -92,6 +72,26 @@
             "recursive-story": 0.58,
             "regex-poetry": 0.58
           }
+        }
+      }
+    },
+    {
+      "model": "huggingface/meta-llama/Meta-Llama-3-8B-Instruct",
+      "provider": "huggingface",
+      "tier": "free",
+      "date": "2026-12-20",
+      "methodology_version": "1.0",
+      "git_commit": "db25292f6c4c",
+      "benchmarks": {
+        "practical_knowledge": {
+          "score": null,
+          "status": "error",
+          "error": "Provider API error"
+        },
+        "creative_technical": {
+          "score": null,
+          "status": "error",
+          "error": "Provider API error"
         }
       }
     }
