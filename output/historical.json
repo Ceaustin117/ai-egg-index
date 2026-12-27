@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-27",
   "models": {
     "together/mistral-7b-instruct": {
       "provider": "together",
@@ -266,6 +266,12 @@
           "methodology_version": "1.0",
           "creative_technical": null,
           "practical_knowledge": null
+        },
+        {
+          "date": "2026-12-27",
+          "methodology_version": "1.0",
+          "creative_technical": null,
+          "practical_knowledge": null
         }
       ],
       "rolling": [
@@ -453,6 +459,9 @@
         },
         {
           "date": "2026-12-20"
+        },
+        {
+          "date": "2026-12-27"
         }
       ]
     },
@@ -792,6 +801,12 @@
           "methodology_version": "1.0",
           "practical_knowledge": 0.5,
           "creative_technical": 0.58
+        },
+        {
+          "date": "2026-12-27",
+          "methodology_version": "1.0",
+          "practical_knowledge": 0.5,
+          "creative_technical": 0.58
         }
       ],
       "rolling": [
@@ -996,6 +1011,11 @@
           "date": "2026-12-20",
           "practical_knowledge": 0.5,
           "creative_technical": 0.558
+        },
+        {
+          "date": "2026-12-27",
+          "practical_knowledge": 0.5,
+          "creative_technical": 0.58
         }
       ]
     },
@@ -1217,6 +1237,12 @@
           "methodology_version": "1.0",
           "practical_knowledge": null,
           "creative_technical": null
+        },
+        {
+          "date": "2026-12-27",
+          "methodology_version": "1.0",
+          "practical_knowledge": null,
+          "creative_technical": null
         }
       ],
       "rolling": [
@@ -1391,6 +1417,9 @@
         },
         {
           "date": "2026-12-20"
+        },
+        {
+          "date": "2026-12-27"
         }
       ]
     },
@@ -1597,6 +1626,12 @@
           "methodology_version": "1.0",
           "practical_knowledge": 0.5,
           "creative_technical": 0.513
+        },
+        {
+          "date": "2026-12-27",
+          "methodology_version": "1.0",
+          "practical_knowledge": null,
+          "creative_technical": null
         }
       ],
       "rolling": [
@@ -1774,6 +1809,11 @@
           "date": "2026-12-20",
           "practical_knowledge": 0.5,
           "creative_technical": 0.535
+        },
+        {
+          "date": "2026-12-27",
+          "practical_knowledge": 0.5,
+          "creative_technical": 0.546
         }
       ]
     }
