@@ -75,13 +75,113 @@ Tasks live in `benchmarks/creative-technical/prompts.json`.
 
 ## Adding a New Free-Tier Provider
 
-**1.** Verify the provider has a free tier with reasonable rate limits.
+Both custom eval scripts (`benchmarks/practical-knowledge/eval.py` and `benchmarks/creative-technical/eval.py`) dispatch through `benchmarks/providers.py`, so you only need to add a provider in one place.
 
-**2.** The custom eval scripts currently use the Groq SDK. To add a new provider, you'll need to update the `_call_llm` method in both eval scripts to support the new provider's API.
+**1.** Confirm the provider has an ongoing free tier (not a credit-only trial; Together AI was removed from `.github/workflows/benchmark.yml` after dropping its standalone free tier).
 
-**3.** Run benchmarks against the new provider and save results to `results/YYYY-MM-DD/`.
+**2.** Add the provider's Python SDK to `requirements.txt`. Follow the existing convention of importing the SDK inside the wrapper function so other providers continue to work if a dependency is missing.
 
-**4.** Update the "Free-Tier Providers Tested" table in `README.md`.
+**3.** Register the provider and add a thin wrapper in `benchmarks/providers.py`:
+
+- Add the lowercase provider key to `SUPPORTED_PROVIDERS`:
+
+```python
+SUPPORTED_PROVIDERS = ("groq", "google", "cohere", "huggingface", "acme")
+```
+
+- Map the provider key to its API key environment variable in `API_KEY_ENV_VARS`:
+
+```python
+API_KEY_ENV_VARS = {
+    "groq": "GROQ_API_KEY",
+    "google": "GOOGLE_API_KEY",
+    "cohere": "COHERE_API_KEY",
+    "huggingface": "HF_TOKEN",
+    "acme": "ACME_API_KEY",
+}
+```
+
+- Implement `_call_<provider>(model, prompt, max_tokens, temperature)` returning the response text string (do not catch exceptions here — `call_llm()` converts them into `"ERROR: <ExcType>: <message>"` strings for the judge):
+
+```python
+def _call_acme(model, prompt, max_tokens, temperature):
+    from acme_sdk import Client
+
+    client = Client(api_key=os.environ["ACME_API_KEY"])
+    resp = client.chat.completions.create(
+        model=model,
+        messages=[{"role": "user", "content": prompt}],
+        max_tokens=max_tokens,
+        temperature=temperature,
+    )
+    return resp.choices[0].message.content
+```
+
+- Add your wrapper to the `dispatcher` dict inside `call_llm()`:
+
+```python
+    dispatcher = {
+        "groq": _call_groq,
+        "google": _call_google,
+        "cohere": _call_cohere,
+        "huggingface": _call_huggingface,
+        "acme": _call_acme,
+    }[provider]
+```
+
+- *(Optional)* If the provider hits free-tier HTTP 429 / RPM limits, add entries to `_MAX_RETRIES` (bounded retries with backoff capped at `_MAX_BACKOFF_S = 20.0`, protected by `_CIRCUIT_THRESHOLD = 3`) and/or `_MIN_INTERVAL_S` (minimum seconds between calls via `_throttle()`).
+
+**4.** Wire the provider into `.github/workflows/benchmark.yml`:
+
+- Pass the secret under `jobs.benchmark.env`:
+
+```yaml
+      ACME_API_KEY: ${{ secrets.ACME_API_KEY }}
+```
+
+- Add the `"provider:model"` pair to `PAIRS` and its env var name to `KEY_VAR` in the `Run custom benchmarks across providers` step:
+
+```bash
+          PAIRS=(
+            "groq:llama-3.1-8b-instant"
+            "google:gemini-2.5-flash"
+            "cohere:command-r-08-2024"
+            "huggingface:meta-llama/Meta-Llama-3-8B-Instruct"
+            "acme:acme-model-id"
+          )
+
+          declare -A KEY_VAR=(
+            [groq]=GROQ_API_KEY
+            [google]=GOOGLE_API_KEY
+            [cohere]=COHERE_API_KEY
+            [huggingface]=HF_TOKEN
+            [acme]=ACME_API_KEY
+          )
+```
+
+- *(Optional)* Only add `"<provider>:<model>"` to `OPENBENCH_PAIRS` if `openbench` / Inspect AI supports remote free-tier inference for that provider without triggering retry storms (Google and HuggingFace are excluded for those reasons).
+
+**5.** Test locally. `GROQ_API_KEY` is always required alongside your new key because the LLM-as-judge uses Groq (`llama-3.3-70b-versatile`):
+
+```bash
+pip install -r requirements.txt
+export GROQ_API_KEY=your_groq_key
+export ACME_API_KEY=your_acme_key
+
+# Run both custom benchmarks with a small limit
+python benchmarks/practical-knowledge/eval.py --provider acme --model acme-model-id --limit 1
+python benchmarks/creative-technical/eval.py --provider acme --model acme-model-id --limit 1
+
+# (Optional) Verify openbench runner if added to OPENBENCH_PAIRS
+python benchmarks/openbench/run.py --provider acme --model acme-model-id --limit 1
+
+# Re-aggregate results into output/latest.json and output/historical.json
+python aggregate.py --frontend output/
+```
+
+Results are written to `results/YYYY-MM-DD/practical-knowledge-<model>.json` and `results/YYYY-MM-DD/creative-technical-<model>.json` (with `/` and `:` in the model name replaced by `-`).
+
+**6.** Update the **Free-Tier Providers Tested** table in `README.md`, and note in your PR that a maintainer will need to add `ACME_API_KEY` as a GitHub Actions secret for the weekly run.
 
 For standard benchmarks (IFEval, GSM8K), openbench already supports 30+ providers — just set the API key and use the appropriate model string:
 
